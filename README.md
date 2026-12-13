@@ -72,7 +72,7 @@ Launch built-in Windows utilities directly from the tray menu:
 
 ## Installation
 
-1. Download the latest `KeyPressCounter-vX.X.X-win-x64.zip` from the [Releases](https://github.com/MarkHazleton/KeyPressCounter/releases) page
+1. Download the latest `KeyPressCounter-vX.X.X-win-x64.zip` from the [Releases](https://github.com/MakeBoldSolutions/KeyPressCounter/releases) page
 2. Extract to any folder
 3. Run `MWH.KeyPressCounter.exe`
 4. The application appears in the system tray immediately
@@ -143,7 +143,7 @@ On Windows, install Git and the [.NET 10 SDK](https://dotnet.microsoft.com/downl
 version specified in [global.json](global.json). The SDK includes the desktop runtime.
 
 ```powershell
-git clone https://github.com/MarkHazleton/KeyPressCounter.git
+git clone https://github.com/MakeBoldSolutions/KeyPressCounter.git
 cd KeyPressCounter
 dotnet --version
 dotnet restore KeyLogger.sln --locked-mode
@@ -345,5 +345,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 **Mark Hazleton** — [markhazleton.com](https://markhazleton.com)
 
 GitHub: [github.com/MarkHazleton](https://github.com/MarkHazleton)
-Project: [github.com/MarkHazleton/KeyPressCounter](https://github.com/MarkHazleton/KeyPressCounter)
-Issues: [github.com/MarkHazleton/KeyPressCounter/issues](https://github.com/MarkHazleton/KeyPressCounter/issues)
+Project: [github.com/MakeBoldSolutions/KeyPressCounter](https://github.com/MakeBoldSolutions/KeyPressCounter)
+Issues: [github.com/MakeBoldSolutions/KeyPressCounter/issues](https://github.com/MakeBoldSolutions/KeyPressCounter/issues)

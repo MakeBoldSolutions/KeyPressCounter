@@ -17,7 +17,7 @@ internal static class BrandTheme
     internal const string Tagline = "Count activity. Keep it private.";
     internal const string ProjectSiteUrl = "https://keypresscounter.makeboldspark.com/";
     internal const string BrandSiteUrl = "https://makeboldspark.com/";
-    internal const string RepositoryUrl = "https://github.com/MarkHazleton/KeyPressCounter";
+    internal const string RepositoryUrl = "https://github.com/MakeBoldSolutions/KeyPressCounter";
     internal const string AuthorSiteUrl = "https://markhazleton.com";
 
     internal static bool HighContrast => SystemInformation.HighContrast;

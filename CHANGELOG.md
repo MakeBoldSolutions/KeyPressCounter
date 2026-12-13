@@ -7,9 +7,9 @@ This file is updated automatically from GitHub release notes when a version tag 
 ## Releases
 
 See the Releases page for packaged binaries and notes:
-- https://github.com/MarkHazleton/KeyPressCounter/releases
+- https://github.com/MakeBoldSolutions/KeyPressCounter/releases
 
 ## v1.0.1 - 2026-03-29
 
-**Full Changelog**: https://github.com/markhazleton/KeyPressCounter/commits/v1.0.1
+**Full Changelog**: https://github.com/MakeBoldSolutions/KeyPressCounter/commits/v1.0.1
 
